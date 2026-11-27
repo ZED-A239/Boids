@@ -13,7 +13,7 @@ João Minami Leomil
 ## Tabela com os parâmetros finais: Pesos das 3 regras: Max Speed, Max Force e Perception
 
 ![Parâmetros Finais](./FlockManager.png).
-![Parâmetros Finais](./Boid Prefab.png).
+![Parâmetros Finais](./BoidPrefab.png).
 
 ## Respostas e registros dos testes da Parte B.
 
